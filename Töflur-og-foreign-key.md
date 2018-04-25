@@ -1,0 +1,1 @@
+Eftir að hafa sett upp töflunar þarf ég að setja upp foreign key og tengja þær allar saman. Svo þegar það er búið fylli ég töflunar af upplýsingum og svo get ég byrjað á verkefna vinnunni. 
